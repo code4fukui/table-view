@@ -1,42 +1,33 @@
 # table-view
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-A simple table viewer component for displaying CSV data on the web.
+A Web/Code project by [Code for FUKUI](https://github.com/code4fukui).
+
+**Live demo**: https://code4fukui.github.io/table-view/
 
 ## Features
-- Displays data from a CSV file in a table format
-- Supports sorting columns by clicking on the column headers
-- Allows filtering data by keyword and date range
-- Paginates the table to display a limited number of rows at a time
-- Provides options to customize the table appearance and behavior
 
-## Usage
-To use the `table-view` component, you need to include the `table-view.js` file in your HTML file and create a `<table-view>` element with the appropriate attributes:
+- CSV data parsing
 
-```html
-<table-view src="./company2.csv" sortkey=moddate sortkey=corporateID sortdesc></table-view>
-```
+## Technology Stack
 
-The `src` attribute specifies the URL of the CSV file to be displayed. The `sortkey` attribute sets the initial sort key, and the `sortdesc` attribute sets the sort order to descending.
+**Browser modules (ES imports):**
 
-You can also customize the table behavior by passing options to the `TableView` constructor:
+- [`stdcomp.js`](https://js.sabae.cc/stdcomp.js)
+- [`CSV.js`](https://js.sabae.cc/CSV.js)
+- [`DateTime.js`](https://js.sabae.cc/DateTime.js)
+- [`input-date.js`](https://code4fukui.github.io/input-datetime/input-date.js)
+- [`indexOfIgnoreZenHan.js`](https://code4fukui.github.io/mojikiban/indexOfIgnoreZenHan.js)
 
-```javascript
-const opts = {
-  appendHeader: () => { /* custom header */ },
-  appendColumn: (data) => { /* custom column */ },
-};
-const tableView = new TableView(data, opts);
-```
 
-## Data / API
-The `table-view` component uses the following libraries and APIs:
+## Installation & Setup
 
-- `stdcomp.js`: for creating standard UI components
-- `CSV.js`: for parsing and working with CSV data
-- `DateTime.js`: for handling date and time operations
-- `input-date.js`: for providing a date input field
-- `mojikiban/indexOfIgnoreZenHan.js`: for performing case-insensitive string matching
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/table-view/
+
+## Contributing
+
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
